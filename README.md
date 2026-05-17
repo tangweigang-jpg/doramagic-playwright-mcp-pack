@@ -1,4 +1,4 @@
-# playwright-mcp Doramagic Pack
+# Playwright MCP AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
@@ -9,6 +9,8 @@ Pack version: `v1.0.0` · Last updated: `2026-05-14`
 Languages: English | [中文](./README.zh-CN.md)
 
 ## The Problem
+
+This is an independent AI context resource pack for microsoft/playwright-mcp.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 Your AI coding agent goes off-script during browser tests — clicking wrong elements, assuming DOM state, or silently skipping assertions you actually needed. The root cause: agents don't know the specific failure modes of `playwright-mcp` until they've already wasted time on them.
 
